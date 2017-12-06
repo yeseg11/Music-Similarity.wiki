@@ -1,1 +1,1 @@
-* [Project Propsoal](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Iteration-0-ZFR)
+* [Project Propsoal](https://github.com/avicohen89/Music-Similarity/blob/master/docs/proposal.pdf)
