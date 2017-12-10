@@ -1,0 +1,22 @@
+## Iteration 1 MVP
+
+In this (Minimum Viable Product) iteration we will conduct research and develop our main infrastructure of the software, it will act as  milestone to the Recommendation system life cycle where the products will be considered as "functional"
+
+Iteration goals:
+
+* define with which parameters our Recommendation system will work
+* Research and discover what information can be extracted from YouTube API
+* Research and discover what information can be extracted from MusicBrantz
+* Research and discover what information can be extracted from last.fm
+* Decide with which database we will work (Casandra etc.)
+* Basic GUI to operate and show the above mentioned operations
+Technologies acquired:
+
+
+Roles:
+
+Avi : Lead Developer for ..
+Sagi : Lead Developer for ..
+Next Iteration
+
+[Iteration 2 alpha]()
