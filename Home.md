@@ -1,15 +1,16 @@
 Welcome to the Music-Similarity wiki!
 In this wiki you will be able to view all files regarding our final project at the Software Engineering program in JCE if you have any questions please contact us by e-mail, which is available at our user profile in github
 
+<img src="https://github.com/avicohen89/Music-Similarity/blob/master/pic/music-colour-splash.jpg" height="300" width="400">
 
-[Project repository]() - code management
+[Project repository](https://github.com/avicohen89/Music-Similarity) - code management
 
-[Wiki]() - acts as table of contents to our project files
+[Wiki](https://github.com/avicohen89/Music-Similarity/wiki) - acts as table of contents to our project files
 
-[Diary]() - diary containing inputs that we learnt and had during our project meetings
+[Diary](https://trello.com/projectcalendar2) - diary containing inputs that we learnt and had during our project meetings
 
-[Documents]() - project documentation
+[Documents](https://github.com/avicohen89/Music-Similarity/tree/master/docs) - project documentation
 
-[Issue board]() - issue management board
+[Issue board](https://github.com/avicohen89/Music-Similarity/issues) - issue management board
 
-[Project Management Board]() - exactly as it sounds
+[Project Management Board](https://github.com/avicohen89/Music-Similarity/projects) - exactly as it sounds
