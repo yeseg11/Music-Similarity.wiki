@@ -16,6 +16,7 @@ Technologies acquired:
 Roles:
 
 Avi : Lead Developer for ..
+
 Sagi : Lead Developer for ..
 Next Iteration
 
