@@ -2,7 +2,7 @@
 
 In this (Minimum Viable Product) iteration we will conduct research and develop our main infrastructure of the software, it will act as  milestone to the Recommendation system life cycle where the products will be considered as "functional"
 
-Iteration goals:
+### Iteration goals:
 
 * define with which parameters our Recommendation system will work
 * Research and discover what information can be extracted from YouTube API
@@ -10,13 +10,13 @@ Iteration goals:
 * Research and discover what information can be extracted from last.fm
 * Decide with which database we will work (Casandra etc.)
 * Basic GUI to operate and show the above mentioned operations
-Technologies acquired:
+### Technologies acquired:
 
 
-Roles:
+## Roles:
 
 * Avi : Lead Developer for ..
 * Sagi : Lead Developer for ..
-Next Iteration
+## Next Iteration
 
-[Iteration 2 alpha]()
+[Iteration 2 alpha](https://github.com/avicohen89/Music-Similarity/wiki/Iteration-2-alpha)
