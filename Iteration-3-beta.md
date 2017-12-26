@@ -5,9 +5,11 @@ additionally, we continue to work on user interface and test the reliability of 
 
 ### Iteration goal
 
-* complete functional product, with complete test coverage and with the required modularity ????
-* Implanting a graphical interface to certain tables in our product using shapes and lines instead of text ???
-* would have completed (if not at previous iteration) and tested also the offline mode ?????
+* complete functional recommendation system, with complete test coverage and with the required modularity
+* add the music similarity functionality to the sysytem
+* Implanting a graphical interface for the recommendation system
+* first graphical interface for the music similarity function.   
+* wrote tests that cover at least 70% from the new functionality (from beta)  
 
 ### Technologies acquired:
 * algorithm?
