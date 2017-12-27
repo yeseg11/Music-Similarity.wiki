@@ -10,6 +10,13 @@ in this document we are doing the research required to finalize and publish our 
 * Project's proposal
 * Market survey
 
+#### TODO issues
+- [x] #6  write proposal document.  
+- [x] #7  send proposal document to Miriam. 
+- [x] #9  Acedamic article regarding the technologies we are going to use in this project lifecycle.  
+- [ ] #10  Possible risks that may appear during the project lifecycle.
+
+
 ## Version Control
 
 * [Github Repository]()
