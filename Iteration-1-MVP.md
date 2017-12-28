@@ -10,6 +10,15 @@ In this (Minimum Viable Product) iteration we will conduct research and develop 
 * Research and discover what information can be extracted from last.fm
 * Decide with which database we will work (Casandra etc.)
 * Basic GUI to operate and show the above mentioned operations
+
+#### TODO issues:
+- [ ] #1  learn MongoDB 
+- [ ] #2  Research and discover what information can be extracted from YouTube API
+- [ ] #13  Research and discover what information can be extracted from last.fm  
+- [ ] #11  define with which parameters our Recommendation system will work
+- [ ] #14  Decide with which database we will work
+- [ ] #3  find tracks by year
+
 ### Technologies acquired:
 
 
