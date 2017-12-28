@@ -23,8 +23,8 @@ in this document we are doing the research required to finalize and publish our 
 
 ## Project's meetings diary
 
-* [Diary]()
+* [Diary](https://calendar.google.com/calendar/embed?src=pnu92pav3s91nku9u35gks3m0c%40group.calendar.google.com&ctz=Asia%2FJerusalem)
 
 ## Next Iteration:
 
-* [Iteration 1]()
+* [Iteration 1](https://github.com/avicohen89/Music-Similarity/wiki/Iteration-1-MVP)
