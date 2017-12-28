@@ -1,4 +1,4 @@
-## Iteration 4 final
+## Iteration 4 Final
 in this iteration, we will have a working product with acceptable user interface ready for reshaping, our product would be released several times to our audience and issues along with bugs and user interface remarks will be implented
 
 ### Iteration goals
