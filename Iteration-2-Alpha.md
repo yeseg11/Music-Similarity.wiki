@@ -11,10 +11,10 @@ while maintaining tests of stability and reliability to our code functions.
 * able to publish an alpha release.
 
 #### TODO issues:
-- [x] #6  write proposal document.  
-- [x] #7  send proposal document to Miriam. 
-- [x] #9  Acedamic article regarding the technologies we are going to use in this project lifecycle.  
-- [ ] #10  Possible risks that may appear during the project lifecycle.
+- [ ] #4  numbers of likes by track.
+- [ ] #15  have a usable recommendation and music similarity system with most of the features available. 
+- [ ] #16  wrote tests are covering at least 70% of our code.  
+- [ ] #17  able to publish an alpha release.
 
 ### Technologies acquired:
 
