@@ -1,4 +1,4 @@
-## Iteration 3 beta
+## Iteration 3 Beta
 
 In this iteration, we will add the music similarity functionality to our recommended system. 
 additionally, we continue to work on user interface and test the reliability of the system. 
