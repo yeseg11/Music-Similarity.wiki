@@ -21,6 +21,9 @@ In this (Minimum Viable Product) iteration we will conduct research and develop 
 
 ### Technologies acquired:
 
+* mongoDB
+* YouTube/musicbrantz/last.fm API
+
 
 ## Roles:
 
