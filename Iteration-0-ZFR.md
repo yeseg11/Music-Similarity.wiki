@@ -23,7 +23,7 @@ in this document we are doing the research required to finalize and publish our 
 
 ## Project's meetings diary
 
-* [Diary](https://trello.com/projectcalendar2)
+* [Diary]()
 
 ## Next Iteration:
 
