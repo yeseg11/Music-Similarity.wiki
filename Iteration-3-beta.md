@@ -15,6 +15,9 @@ additionally, we continue to work on user interface and test the reliability of 
 * algorithm?
 * mongoDB
 * YouTube/MusicBrantz/Last.fm API
+
+#### TODO issues:
+
 ## Roles
 
 * Avi: Lead developer
