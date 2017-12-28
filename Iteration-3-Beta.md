@@ -24,4 +24,4 @@ additionally, we continue to work on user interface and test the reliability of 
 * Sagi: Lead developer
 ## Next Iteration
 
-[Iteration 4 final](https://github.com/avicohen89/Music-Similarity/wiki/Iteration-4-final)
+[Iteration 4 Final](https://github.com/avicohen89/Music-Similarity/wiki/Iteration-4-final)
