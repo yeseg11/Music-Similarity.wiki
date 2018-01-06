@@ -27,4 +27,4 @@ while maintaining tests of stability and reliability to our code functions.
 
 ## Next Iteration
 
-[Iteration 3 - beta]()
+[Iteration 3 - beta](https://github.com/avicohen89/Music-Similarity/wiki/Iteration-3-beta)
