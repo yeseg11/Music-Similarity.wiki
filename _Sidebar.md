@@ -20,9 +20,7 @@
   * [Iteration 4 Final](https://github.com/avicohen89/Music-Similarity/wiki/Iteration-4-final)
 
 * Manuals:
-  * [User Manual(Android)]()
   * [User Manual(WEB)]()
-  * [User Manual(iOS)]()
   * [Developers Manual]()
 
 * Reviews:
