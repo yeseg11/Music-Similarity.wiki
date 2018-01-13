@@ -5,7 +5,7 @@
 
    * [Project Inception](https://github.com/yeseg11/Let-it-know/wiki/Project-Inception)
    * [SRS](https://github.com/yeseg11/Let-it-know/wiki/SRS)
-   * [SDS](https://github.com/yeseg11/Let-it-know/wiki/SDS)
+   * [SDS](https://github.com/avicohen89/Music-Similarity/wiki/SDS)
 
 * Iterations:
  
