@@ -12,16 +12,16 @@ In this (Minimum Viable Product) iteration we will conduct research and develop 
 * Basic GUI to operate and show the above mentioned operations
 
 #### TODO issues:
-- [ ] #1  learn MongoDB 
-- [ ] #2  Research and discover what information can be extracted from YouTube API
-- [ ] #12  Research and discover what information can be extracted from MusicBrantz
-- [ ] #13  Research and discover what information can be extracted from last.fm  
-- [ ] #11  define with which parameters our Recommendation system will work
-- [ ] #14  Decide with which database we will work
-- [ ] #3  find tracks by year
-- [ ] #22  Research and discover what information can be extracted from discogs.com
-- [ ] #5  fix how to get more then 100 track's from artist
-- [ ] #8  Use-cases, UML screens as planning procedure to the project
+- [x] #1  learn MongoDB 
+- [x] #2  Research and discover what information can be extracted from YouTube API
+- [x] #12  Research and discover what information can be extracted from MusicBrantz
+- [x] #13  Research and discover what information can be extracted from last.fm  
+- [x] #11  define with which parameters our Recommendation system will work
+- [x] #14  Decide with which database we will work
+- [x] #3  find tracks by year
+- [x] #22  Research and discover what information can be extracted from discogs.com
+- [x] #5  fix how to get more then 100 track's from artist
+- [x] #8  Use-cases, UML screens as planning procedure to the project
 
 
 ### Technologies acquired:
