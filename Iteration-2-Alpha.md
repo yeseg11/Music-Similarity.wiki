@@ -20,10 +20,17 @@ while maintaining tests of stability and reliability to our code functions.
 
 * mongoDB
 * YouTube/musicbrantz/last.fm API
+
+### Consultation Meeting
+consultation meeting with mongoDB expert Noam Tzor
+[subjects meeting](https://github.com/avicohen89/Music-Similarity/blob/master/docs/Music%20Similarity-%20data%20model-%20mongoDB.pdf)
+[summery of the meeting](https://github.com/avicohen89/Music-Similarity/blob/master/docs/summery-meeting%20with%20Noam.pdf)
+
 ## Roles
 
 * Avi : Lead developer 
 * Sagi : Lead developer
+
 
 ## Next Iteration
 
