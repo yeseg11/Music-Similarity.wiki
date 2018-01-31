@@ -17,6 +17,7 @@ while maintaining tests of stability and reliability to our code functions.
 - [x] #23  we should add link to YouTube and show it in new frame as attached to index page
 - [x] #24  create short video about project and alpha iteration
 - [x] #25  add documentation to code files
+- [x] #27  add readme file to Alpha release
 - [x] #15  have a usable recommendation and music similarity system with most of the features available.
 - [x] #17  able to publish an alpha release.
 
