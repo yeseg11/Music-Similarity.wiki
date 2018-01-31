@@ -15,7 +15,7 @@ in this document we are doing the research required to finalize and publish our 
 - [x] #7  send proposal document to Miriam. 
 - [x] #9  Acedamic article regarding the technologies we are going to use in this project lifecycle.  
 - [x] #10  Possible risks that may appear during the project lifecycle.
-- [x] #8  Use-cases, UML screens as planning procedure to the project
+
 
 
 ## Version Control
