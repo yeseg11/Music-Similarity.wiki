@@ -1,11 +1,11 @@
 *  [Home](https://github.com/avicohen89/Music-Similarity/wiki)
 
 
-* Pre-project:
+* Reports:
 
-   * [Project Inception](https://github.com/yeseg11/Let-it-know/wiki/Project-Inception)
-   * [SRS](https://github.com/yeseg11/Let-it-know/wiki/SRS)
-   * [SDS](https://github.com/avicohen89/Music-Similarity/wiki/SDS)
+   * [proposal](https://github.com/avicohen89/Music-Similarity/blob/master/docs/proposal.pdf)
+   * [Alpha]()
+ 
 
 * Iterations:
  
