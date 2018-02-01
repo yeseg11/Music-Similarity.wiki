@@ -4,7 +4,7 @@
 * Reports:
 
    * [proposal](https://github.com/avicohen89/Music-Similarity/blob/master/docs/proposal.pdf)
-   * [Alpha]()
+   * [Alpha](https://github.com/avicohen89/Music-Similarity/blob/master/docs/Alpha%20report.pdf)
  
 
 * Iterations:
