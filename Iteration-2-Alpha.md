@@ -24,6 +24,7 @@ while maintaining tests of stability and reliability to our code functions.
 ### Technologies acquired:
 
 * mongoDB
+* Node.js
 * YouTube/musicbrantz/last.fm API
 
 ### Consultation Meeting
