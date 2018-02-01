@@ -9,7 +9,7 @@ In this wiki you will be able to view all files regarding our final project at t
 
 [Diary](https://calendar.google.com/calendar/embed?src=pnu92pav3s91nku9u35gks3m0c%40group.calendar.google.com&ctz=Asia%2FJerusalem) - diary containing inputs that we learnt and had during our project meetings
 
-[Documents](https://github.com/avicohen89/Music-Similarity/tree/master/docs) - project documentation
+[Documents](https://github.com/avicohen89/Music-Similarity/wiki/Documents) - project documentation
 
 [Issue board](https://github.com/avicohen89/Music-Similarity/issues) - issue management board
 
