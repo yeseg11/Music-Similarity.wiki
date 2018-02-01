@@ -5,14 +5,14 @@
 
 ## Software Design
 
-* [Architecture](https://github.com/avicohen89/Music-Similarity/blob/master/docs/Architecture%20color.pdf)
-* [Class diagram]()
+* [Architecture]()
 * [State charts](https://github.com/avicohen89/Music-Similarity/blob/master/docs/state%20chart.pdf) 
 * [Sequence diagram](https://github.com/avicohen89/Music-Similarity/blob/master/docs/sequance%20diagram.png)
+* [Use cases](https://github.com/avicohen89/Music-Similarity/blob/master/docs/use%20cases.pdf)
 
 ## films
 
-* [Alpha short film]()
+* [Alpha short film](https://youtu.be/Kuv0vKDEa68)
 
 ## meetings
 
