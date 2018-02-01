@@ -20,8 +20,8 @@ additionally, we continue to work on user interface and test the reliability of 
 
 ## Roles
 
-* Avi: Lead developer
-* Sagi: Lead developer
+* Avi: developer
+* Sagi: developer
 ## Next Iteration
 
 [Iteration 4 Final](https://github.com/avicohen89/Music-Similarity/wiki/Iteration-4-final)
