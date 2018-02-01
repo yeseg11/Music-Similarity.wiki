@@ -33,8 +33,8 @@ consultation meeting with mongoDB expert Noam Tzor
 
 ## Roles
 
-* Avi : Lead developer 
-* Sagi : Lead developer
+* Avi : developer, researcher, lead GUI
+* Sagi : developer, researcher, lead Database
 
 
 ## Next Iteration
