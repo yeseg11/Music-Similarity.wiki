@@ -5,7 +5,7 @@
 
 ## Software Design
 
-* [Architecture]()
+* [Architecture](https://github.com/avicohen89/Music-Similarity/blob/master/docs/Architecture%20new.pdf)
 * [State charts](https://github.com/avicohen89/Music-Similarity/blob/master/docs/state%20chart.pdf) 
 * [Sequence diagram](https://github.com/avicohen89/Music-Similarity/blob/master/docs/sequance%20diagram.png)
 * [Use cases](https://github.com/avicohen89/Music-Similarity/blob/master/docs/use%20cases.pdf)
