@@ -32,8 +32,8 @@ In this (Minimum Viable Product) iteration we will conduct research and develop 
 
 ## Roles:
 
-* Avi : Developer
-* Sagi : Developer
+* Avi : Developer, researcher
+* Sagi : Developer, researcher
 ## Next Iteration
 
 [Iteration 2 alpha](https://github.com/avicohen89/Music-Similarity/wiki/Iteration-2-alpha)
