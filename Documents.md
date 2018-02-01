@@ -12,7 +12,7 @@
 
 ## films
 
-* [Alpha short film](https://youtu.be/Kuv0vKDEa68)
+* [Alpha Short video](https://youtu.be/Kuv0vKDEa68)
 
 ## meetings
 
