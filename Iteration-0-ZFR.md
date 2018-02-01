@@ -20,7 +20,7 @@ in this document we are doing the research required to finalize and publish our 
 
 ## Version Control
 
-* [Github Repository]()
+* [Github Repository](https://github.com/avicohen89/Music-Similarity/releases)
 
 ## Project's meetings diary
 
