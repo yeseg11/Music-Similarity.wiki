@@ -25,7 +25,7 @@
 
 * Manuals:
   * [User Manual(WEB)](https://github.com/avicohen89/Music-Similarity/wiki/User-Manual(WEB))
-  * [Developers Manual]()
+  * [Developers Manual](https://github.com/avicohen89/Music-Similarity/wiki/Developers-Manual)
 
 * Reviews:
 
