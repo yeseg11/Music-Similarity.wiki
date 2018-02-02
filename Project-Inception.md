@@ -30,7 +30,7 @@ our fifth step is to make sure that our system are works properly and we ready f
 1. Iteration 0 :  estimated completion time- 1 month .
 2. Iteration 1 :  estimated completion time- 1 month .
 3. Iteration 2 :  estimated completion time- 3 month .
-4. Iteration 3 :  estimates completion time- 2 month . 
+4. Iteration 3 :  estimated completion time- 2 month . 
 5. Iteration 4 :  estimated completion time- 2 month . 
 
 ##fix
