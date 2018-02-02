@@ -66,7 +66,7 @@ Code share will be via Github
 
 ### Initial Architecture
 
-![Deployment Diagram](https://github.com/avicohen89/Music-Similarity/blob/master/docs/Architecture%20new.pdf)
+![Deployment Diagram](https://github.com/avicohen89/Music-Similarity/blob/master/docs/sequance%20diagram.png)
 
 ### Testing Strategy
 
