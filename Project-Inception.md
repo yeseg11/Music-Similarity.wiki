@@ -13,11 +13,13 @@ our fifth step is to make sure that our system are works properly and we ready f
 
 ### Initial Feature List
 
-0. Make a basic design level including a basic monthly calendar
+0. do research about witch platform and APIs we should work with.
 
-1. try to sync a non-dynamic facebook event page to the calendar
+1. create database and get all the information into the database in the best way for our system
 
-2. try to load the facebook page directly from a database and use the previous engine (level 2 engine) to load events to calendars
+2. try to get the information from our database- basic recommendation system   
+
+3. improve the recommendation algorithm
 
 
 ### Initial Planning
@@ -25,14 +27,13 @@ our fifth step is to make sure that our system are works properly and we ready f
 ![Iterations Diagram](https://github.com/yeseg11/Let-it-know/blob/master/pic/New%20Doc%202017-03-08%20(1).jpg)
 
 #### time Estimation:
-1. Iteration 0 :  1.3.17-9.3.17 (only a few days) .
-2. Iteration 1 :  [Meeting Summery ](https://github.com/yeseg11/Let-it-know/blob/master/docs/meeting.doc)
+1. Iteration 0 :  estimated completion time- 1 month .
+2. Iteration 1 :  estimated completion time- 1 month .
+3. Iteration 2 :  estimated completion time- 3 month .
+4. Iteration 3 :  estimates completion time- 2 month . 
+5. Iteration 4 :  estimated completion time- 2 month . 
 
-3. Iteration 2 :  estimated completion time- 3 weeks .
-4. Iteration 3 :  estimates completion time- 4 weeks . 
-5. Iteration 4 :  estimated completion time- 3 weeks . 
-6. Iteration 5 :  last fixes and costumer installation- 3 weeks .(*if necessary)
-
+##fix
 
 ### Risk Management
 
@@ -53,13 +54,16 @@ The software will be developed on Visual Studio Code IDE and Notepad++ and will 
 Google Chrome browser and Apple Safari browser, our API will include calandar API that we will choose at a later step, our database and website will be hosted on Google Firebase server.
 
 ### Tools
-The product will be delivered and distribute to the client via Firebase service.
+The product will be delivered and distribute to the client via mongoDB database.
+
+##fix
 
 ### Version Control
 Using a master and branches. Each megre will be test and verify no collisions.
 
 ### Coding Convention
 Code share will be via Github
+
 ### Initial Architecture
 
 ![Deployment Diagram](https://github.com/yeseg11/Let-it-know/blob/master/pic/New%20Doc%202017-03-13.jpg)
