@@ -1,5 +1,9 @@
 *  [Home](https://github.com/avicohen89/Music-Similarity/wiki)
 
+* Pre-project:
+
+   * [Project Inception](https://github.com/avicohen89/Music-Similarity/blob/master/docs/proposal.pdf)
+
 
 * Reports:
 
