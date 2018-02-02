@@ -1,17 +1,15 @@
 # Project Inception / Planning Page
 
 ### Process
-our first step is to plan how our software should theoriticilly work and draw our systems and subsystems to understand the software design.
+our first step is to plan how our software should theoretically work and draw our systems and subsystems to understand the software design.
 
 our second step is to list the API(s) that we would use and attempt basic code with them to understand their work, at the end of this step we would have a list of our chosen APIs.
 
-our third step is to start developing the basic page design and a basic calendar and attempt the hardest part imagined - add a basic Facebook event handler.
+our third step is to create database that contain all information from the APIs and start developing the system design and a basic recommendation system and attempt the hardest part imagined - get a basic recommendation from the system. also do testing plan and performance.
 
-our fourth step is to create permission database (or system) and combine it with event database (or system) and combine it to the basic page setup from the third step.
+our fourth step is to saving information about our users and then improve the recommendation algorithm and do the music similarity by similar tags. also do testing plan and performance.
 
-our fifth step is to enhance our previous engines and fuse them into one - our systems will also be more dynamic and their input will vary on database.
-
-our sixth step is to add recommendations list and to add optional feautures (depends on time).	
+our fifth step is to make sure that our system are works properly and we ready for final release.	
 
 ### Initial Feature List
 
