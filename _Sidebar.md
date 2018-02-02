@@ -24,7 +24,7 @@
   * [Iteration 4 Final](https://github.com/avicohen89/Music-Similarity/wiki/Iteration-4-final)
 
 * Manuals:
-  * [User Manual(WEB)]()
+  * [User Manual(WEB)](https://github.com/avicohen89/Music-Similarity/wiki/User-Manual(WEB))
   * [Developers Manual]()
 
 * Reviews:
