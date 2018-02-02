@@ -2,7 +2,7 @@
 
 * Pre-project:
 
-   * [Project Inception](https://github.com/avicohen89/Music-Similarity/blob/master/docs/proposal.pdf)
+   * [Project Inception](https://github.com/avicohen89/Music-Similarity/wiki/Project-Inception)
 
 
 * Reports:
