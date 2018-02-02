@@ -47,9 +47,17 @@ our fifth step is to make sure that our system are works properly and we ready f
 |6||||
 |7||||
 |8||||
-|6||||
-|6||||
-|6||||
+|9||||
+|10||||
+|11||||
+|12||||
+|13||||
+|14||||
+|15||||
+|16||||
+|17||||
+|18||||
+|19||||
 
 
 ## Development
