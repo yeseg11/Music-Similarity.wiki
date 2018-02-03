@@ -3,7 +3,7 @@ in this iteration, we will have a working product with acceptable user interface
 
 ### Iteration goals
 * acquire the user-interface that will satisfy most of our audience (projects managers) of our client
-* release the application in Google's Play store
+* release the recommendation system
 * Submit the project to JCE as a complete and finished project
 * test coverage reporting error-free application with all the major functions used in the test coverage
 
