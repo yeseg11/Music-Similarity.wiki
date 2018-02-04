@@ -24,7 +24,7 @@ our fifth step is to make sure that our system are works properly and we ready f
 
 ### Initial Planning
 
-![Iterations Diagram](https://github.com/yeseg11/Let-it-know/blob/master/pic/New%20Doc%202017-03-08%20(1).jpg)
+![Iterations Diagram]()
 
 #### time Estimation:
 1. Iteration 0 :  estimated completion time- 1 month .
@@ -39,19 +39,19 @@ our fifth step is to make sure that our system are works properly and we ready f
 
 |   | Risk | Severity | Response |
 |---|------|----------|----------|
-| 1 | Incompatibility of the youtube api to the project needs| 5 | Use another platform |
-| 2 |  |  | |
-| 3 |  |  |  |
-|4||||
-|5||||
-|6||||
-|7||||
-|8||||
-|9||||
-|10||||
-|11||||
-|12||||
-|13||||
+| 1 |Incompatibility of the YouTube API to the project needs|5|Use another platform|
+| 2 |Incompatibility of the MusicBrainz API to the project needs|5|Use another platform|
+| 3 |Incompatibility of the Last.fm API to the project needs|1|Use YouTube, MusicBrainz|
+|4|Incompatibility of the Discogs API to the project needs|1|Use YouTube, MusicBrainz|
+|5|choose wrong category for recommendation system|3|change the category|
+|6|YouTube wont play in our system|4|check copyright|
+|7|slow, low quality database|5|change the choose in MongoDB to another database|
+|8|GUI are not friendly for the user|3|change GUI and suit for the user|
+|9|not finding link for YouTube for a song in the database|4|the song probably are not popular and wont be display|
+|10|slow algorithm|4|improve/change the algorithm|
+|11|learning the APIs|2|research about API|
+|12|update version for APIs|1|match the new version to the system|
+|13|index of songs are wont update in Last.fm|2|use in YouTube|
 |14||||
 |15||||
 |16||||
