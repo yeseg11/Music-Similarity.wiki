@@ -52,12 +52,12 @@ our fifth step is to make sure that our system are works properly and we ready f
 |11|learning the APIs|2|research about API|
 |12|update version for APIs|1|match the new version to the system|
 |13|index of songs are wont update in Last.fm|2|use in YouTube|
-|14||||
-|15||||
-|16||||
-|17||||
-|18||||
-|19||||
+|14|not finding external database that adapted to system needs|4|try to search by near country or age|
+|15|change the purpose of the system|1|adopt the system|
+|16|crash of YouTube or MusicBrainz|5|using another platform, getting all data that we need to private database|
+|17|Node.js server are not connect|5|checking the connection, otherwise exit with error message|
+|18|the time of transfer data is too long|4|getting all data the we need before|
+|19|YouTube link are wont fit to the name of the song|3|compliance check between the name and name link |
 
 
 ## Development
