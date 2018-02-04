@@ -27,6 +27,3 @@
   * [User Manual(WEB)](https://github.com/avicohen89/Music-Similarity/wiki/User-Manual(WEB))
   * [Developers Manual](https://github.com/avicohen89/Music-Similarity/wiki/Developers-Manual)
 
-* Reviews:
-
-  * [SDS review]()
