@@ -77,9 +77,9 @@ Using a master and branches. Each megre will be test and verify no collisions.
 Code share will be via Github
 
 ### Initial Architecture
-/*
+
 ![Deployment Diagram](https://github.com/avicohen89/Music-Similarity/blob/master/docs/Architecture.PNG)
-*/
+
 ### Testing Strategy
 
 e.g., we will write a manual acceptance test script for every major use case and automated unit tests for core functionality.
