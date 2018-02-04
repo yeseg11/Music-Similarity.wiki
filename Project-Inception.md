@@ -24,7 +24,7 @@ our fifth step is to make sure that our system are works properly and we ready f
 
 ### Initial Planning
 
-![Iterations Diagram]()
+![Iterations Diagram](https://github.com/avicohen89/Music-Similarity/blob/master/docs/iterasion.PNG)
 
 #### time Estimation:
 1. Iteration 0 :  estimated completion time- 1 month .
