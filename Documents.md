@@ -2,7 +2,7 @@
 
 * [Project Propsoal](https://github.com/avicohen89/Music-Similarity/blob/master/docs/proposal.pdf)
 * [Alpha report](https://github.com/avicohen89/Music-Similarity/blob/master/docs/Alpha%20report.pdf)
-* [Beta report]()
+* [Beta report](https://github.com/avicohen89/Music-Similarity/blob/master/docs/Beta%20report.pdf)
 
 ## Software Design
 
