@@ -2,6 +2,7 @@
 
 * [Project Propsoal](https://github.com/avicohen89/Music-Similarity/blob/master/docs/proposal.pdf)
 * [Alpha report](https://github.com/avicohen89/Music-Similarity/blob/master/docs/Alpha%20report.pdf)
+* [Beta report]()
 
 ## Software Design
 
@@ -13,6 +14,7 @@
 ## films
 
 * [Alpha Short video](https://youtu.be/Kuv0vKDEa68)
+* [Final short video]()
 
 ## meetings
 
