@@ -1,7 +1,7 @@
 # Music Similarity
 
 ## install :
-  * 1. Click on the [link](https://postjceac-my.sharepoint.com/:u:/g/personal/sagima_post_jce_ac_il/EbWvxQxLV55Hkl_hFCs7dO8B96D-tJI_HEhC0ja4ngZQTQ?e=iPKQpQ) and download the dump file, unzip it, add it to Alpha folder.
+  * 1. Click on the [link](https://postjceac-my.sharepoint.com/:u:/g/personal/sagima_post_jce_ac_il/EbWvxQxLV55Hkl_hFCs7dO8B96D-tJI_HEhC0ja4ngZQTQ?e=iPKQpQ) and download the dump file, unzip it, add it to Final folder.
   * 2. Open terminal and write "mongorestore dump".
   * 3. run npm i --force to install the node_modules- write "npm install".
   * 4. In a new terminal run "node app.js ".
