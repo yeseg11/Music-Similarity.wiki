@@ -2,7 +2,6 @@
 in this iteration, we will have a working recommendation system that included music similarity operation, acceptable user interface ready. our system would be released several times to our audience and issues along with bugs and user interface remarks will be fixed.
 
 ### Iteration goals
-* 
 * release music recommendation system
 * Submit the project to JCE as a complete and finished project
 * test coverage reporting error-free application with all the major functions used in the test coverage
