@@ -1,12 +1,12 @@
 ## Iteration 2 Alpha
 
-In this iteration we will complete our recommendation system ideal state with the required user interface as we planed and for TAMARINGA software.
-we will have usable recommendation system by the end of this iteration, that included music similarity operation.
+In this iteration we will complete our recommendation system ideal state with the required user interface as we planed and for TAtAtIttA software.
+we will have usable music recommendation system by the end of this iteration, that included Database.
 while maintaining tests of stability and reliability to our code functions.
 
 ### Iteration goals
 
-* have a usable recommendation and music similarity system with most of the features available.
+* have a usable music recommendation system with most of the features available.
 * wrote tests are covering at least 70% of our code.
 * able to publish an alpha release.
 
@@ -25,7 +25,7 @@ while maintaining tests of stability and reliability to our code functions.
 
 * mongoDB
 * Node.js
-* YouTube/musicbrantz/last.fm API
+* YouTube and musicbrantz API
 
 ### Consultation Meeting
 consultation meeting with mongoDB expert Noam Tzor
