@@ -10,7 +10,7 @@
    * [proposal](https://github.com/avicohen89/Music-Similarity/blob/master/docs/proposal.pdf)
    * [Alpha](https://github.com/avicohen89/Music-Similarity/blob/master/docs/Alpha%20report.pdf)
    * [Beta](https://github.com/avicohen89/Music-Similarity/blob/master/docs/Beta%20report.pdf)
-   * [Final]()
+   * [Final](https://github.com/avicohen89/Music-Similarity/blob/master/docs/final%20report.pdf)
  
 
 * Iterations:
