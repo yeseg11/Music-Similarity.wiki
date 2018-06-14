@@ -19,11 +19,11 @@ in this iteration, we will have a working recommendation system that included mu
 - [x] #42  create playlist by 5 years with 20 best song.
 - [x] #43  user can vote for a song more then one time.
 - [x] #44  display 10 random song from the playlist.
-- [ ] #49  create short video about project.
-- [ ] #48  write a Final report.
-- [ ] #37  The songs can be rated on a scale of 1-5
-- [ ] #30  Testing
-- [ ] #29  Iteration 4 Final
+- [x] #49  create short video about project.
+- [x] #48  write a Final report.
+- [x] #37  The songs can be rated on a scale of 1-5
+- [x] #30  Testing
+- [x] #29  Iteration 4 Final
 
 ### Roles
 * Avi: developer, researcher, lead GUI
