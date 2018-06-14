@@ -13,4 +13,4 @@ In this wiki you will be able to view all files regarding our final project at t
 
 [Issue board](https://github.com/avicohen89/Music-Similarity/issues) - issue management board
 
-[Project Management Board](https://github.com/avicohen89/Music-Similarity/projects) - exactly as it sounds
+[Project Management Board](https://github.com/avicohen89/Music-Similarity/projects/2) - exactly as it sounds
