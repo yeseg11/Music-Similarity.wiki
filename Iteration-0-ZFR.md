@@ -20,7 +20,7 @@ in this document we are doing the research required to finalize and publish our 
 
 ## Version Control
 
-* [Github Repository](https://github.com/avicohen89/Music-Similarity/releases)
+* [Github Repository](https://github.com/yeseg11/Music-Similarity-sd/releases)
 
 ## Project's meetings diary
 
@@ -28,4 +28,4 @@ in this document we are doing the research required to finalize and publish our 
 
 ## Next Iteration:
 
-* [Iteration 1](https://github.com/avicohen89/Music-Similarity/wiki/Iteration-1-MVP)
+* [Iteration 1](https://github.com/yeseg11/Music-Similarity-sd/wiki/Iteration-1-MVP)
